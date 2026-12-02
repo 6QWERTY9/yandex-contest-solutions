@@ -82,7 +82,7 @@
 - [x] **yandex-45-toy-maze** — Игрушечный лабиринт (Easy)
 - [x] **yandex-640-chase** — Погоня (Easy)
 - [x] **yandex-696-from-dead-end-to-dead-end** — Из тупика в тупик (Easy)
-- [ ] **yandex-760-interesting-journey** — Интересное путешествие (Easy)
+- [x] **yandex-760-interesting-journey** — Интересное путешествие (Easy)
 
 ---
 

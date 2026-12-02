@@ -64,14 +64,14 @@
         - **Функция будет принимать три аргумента:**
             - `n`: длина матрицы `number`
             - `k`: максимальное расстояние без дозаправки типа `number`
-            - `cityCoords`: двумерный массив `string[][]` в формате ["0", "0"], ["0", "2"]
+            - `cityCoords`:  массив `string[]` в формате ["0", "0"], ["0", "2"]
 
         - **Заводим переменную `matrix`:** `const matrix = Array.from({length: n}, () => new Array(n).fill(-1))`
 
         - **Запускаем циклы:**
             - `for (let i = 0; i < n; i++)`
                 - `for (let j = i + 1; j < n; j++)`
-                    - Для удобства заводим две переменные `city1 = cityCoords[i]` и `city2 = cityCoords[j]`
+                    - Для удобства заводим две переменные `city1 = cityCoords[i].split(/\s+/)` и `city2 = cityCoords[j].split(/\s+/)`
                     - Считаем расстояния по формуле `dist = (Math.abs(+city1[0] - +city2[0])) + (Math.abs(+city1[1] - +city2[1]))`
 
                     - **Проверки:**
