@@ -39,6 +39,12 @@
 - [x] **yandex-287-managers** – Руководители (Medium)
 - [x] **yandex-393-two-centers** – Два центра (Medium)
 - [x] **yandex-602-create-cycles-2-0** – Создать циклы (2.0) (Medium)
+- [x] **yandex-43-two-horses** — Два коня (Easy)
+- [x] **yandex-44-numbers** — Числа (Easy)
+- [x] **yandex-45-toy-maze** — Игрушечный лабиринт (Easy)
+- [x] **yandex-640-chase** — Погоня (Easy)
+- [x] **yandex-696-from-dead-end-to-dead-end** — Из тупика в тупик (Easy)
+- [x] **yandex-760-interesting-journey** — Интересное путешествие (Easy)
 
 ### 📂 03. Кучи и Сортировки (`03-heaps-and-sorting`)
 *Изучение эффективных структур данных, двоичных деревьев и приоритетных очередей.*
@@ -77,12 +83,11 @@
 ### 📂 04. Еженедельный спринт (`04-weekly-sprint`)
 *План штурма задач легкой/средней сложности на эту неделю.*
 
-- [x] **yandex-43-two-horses** — Два коня (Easy)
-- [x] **yandex-44-numbers** — Числа (Easy)
-- [x] **yandex-45-toy-maze** — Игрушечный лабиринт (Easy)
-- [x] **yandex-640-chase** — Погоня (Easy)
-- [x] **yandex-696-from-dead-end-to-dead-end** — Из тупика в тупик (Easy)
-- [x] **yandex-760-interesting-journey** — Интересное путешествие (Easy)
+- [ ] **yandex-13-the-path-in-the-graph** — Путь в графе (Medium)
+- [ ] **yandex-16-metro-2** — Пересадки (Medium)
+- [ ] **yandex-47-stalker** — Сталкер (Medium)
+- [ ] **yandex-536-board-with-coins** — Доска с монетами (Medium)
+
 
 ---
 
