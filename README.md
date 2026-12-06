@@ -83,7 +83,7 @@
 ### 📂 04. Еженедельный спринт (`04-weekly-sprint`)
 *План штурма задач легкой/средней сложности на эту неделю.*
 
-- [ ] **yandex-13-the-path-in-the-graph** — Путь в графе (Medium)
+- [x] **yandex-13-the-path-in-the-graph** — Путь в графе (Medium)
 - [ ] **yandex-16-metro-2** — Пересадки (Medium)
 - [ ] **yandex-47-stalker** — Сталкер (Medium)
 - [ ] **yandex-536-board-with-coins** — Доска с монетами (Medium)
